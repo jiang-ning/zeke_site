@@ -321,6 +321,11 @@
       ]
     }
   },
+  "relatedProducts": {
+    "heading": "Du même éditeur",
+    "fluxbench": "Des outils pour les diagrammes de processus BPMN et les modèles de décision DMN, incluant FlowDelta pour comparer des versions côte à côte.",
+    "cherryquery": "Effectuez des recherches dans vos documents, e-mails, archives et fichiers numérisés sous Windows, sans avoir à importer vos fichiers."
+  },
   "footer": {
     "copyright": "InnerOutliner. Tous droits réservés.",
     "linksAriaLabel": "Liens du pied de page",

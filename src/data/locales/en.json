@@ -275,6 +275,12 @@
     }
   },
 
+  "relatedProducts": {
+    "heading": "More from the maker",
+    "fluxbench": "Tools for BPMN process diagrams and DMN decision models, including FlowDelta for comparing versions side by side.",
+    "cherryquery": "Search inside documents, emails, archives, and scanned files on Windows without uploading your files."
+  },
+
   "footer": {
     "copyright": "InnerOutliner. All rights reserved.",
     "linksAriaLabel": "Footer links",

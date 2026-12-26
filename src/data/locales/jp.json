@@ -321,6 +321,11 @@
       ]
     }
   },
+  "relatedProducts": {
+    "heading": "開発元からのその他の製品",
+    "fluxbench": "BPMNプロセス図やDMN意思決定モデルを作成するためのツール。バージョン同士を並べて比較できる「FlowDelta」なども含まれます。",
+    "cherryquery": "ファイルをアップロードすることなく、Windows上のドキュメント、メール、アーカイブ、スキャン済みファイル内を検索できます。"
+  },
   "footer": {
     "copyright": "InnerOutliner. 無断複写・転載を禁じます。",
     "linksAriaLabel": "フッターリンク",

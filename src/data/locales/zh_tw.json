@@ -321,6 +321,11 @@
       ]
     }
   },
+  "relatedProducts": {
+    "heading": "來自開發者的更多產品",
+    "fluxbench": "用於 BPMN 流程圖與 DMN 決策模型的工具，包含可並排比較不同版本的 FlowDelta。",
+    "cherryquery": "無需上傳檔案，即可在 Windows 系統內搜尋文件、電子郵件、封存檔及掃描檔案。"
+  },
   "footer": {
     "copyright": "InnerOutliner。版權所有。",
     "linksAriaLabel": "頁腳連結",

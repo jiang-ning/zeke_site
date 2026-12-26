@@ -919,14 +919,21 @@ h1 {
 .spotlight-visual [fill="#fff"] { fill: #fff; }
 
 /* Showcase section */
-.showcase-section {
+.showcase-section,
+.related-products {
   margin-bottom: 28px;
 }
 
-.showcase-grid {
+.showcase-grid,
+.related-products-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
   gap: 20px;
+}
+
+.related-products h3 a {
+  text-decoration: underline;
+  text-underline-offset: 3px;
 }
 
 .showcase-card {
@@ -1141,7 +1148,8 @@ h1 {
     grid-template-columns: 1fr;
   }
 
-  .showcase-grid {
+  .showcase-grid,
+  .related-products-grid {
     grid-template-columns: 1fr;
   }
 
