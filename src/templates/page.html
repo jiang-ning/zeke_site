@@ -382,6 +382,24 @@
         {{/each}}
       </div>
 
+      <section class="related-products" aria-labelledby="related-products-title">
+        <div class="section-header">
+          <h2 id="related-products-title">{{relatedProducts.heading}}</h2>
+        </div>
+        <div class="related-products-grid">
+          <article class="feature-card">
+            <img class="feature-icon" src="/images/fluxbench.svg" alt="" width="48" height="48" loading="lazy" />
+            <h3><a href="https://fluxbench.dev/">FluxBench</a></h3>
+            <p>{{relatedProducts.fluxbench}}</p>
+          </article>
+          <article class="feature-card">
+            <img class="feature-icon" src="/images/cherryquery.svg" alt="" width="48" height="48" loading="lazy" />
+            <h3><a href="https://cherryquery.com/">CherryQuery</a></h3>
+            <p>{{relatedProducts.cherryquery}}</p>
+          </article>
+        </div>
+      </section>
+
       <!-- Footer -->
        <footer class="footer">
         <div class="footer-left">&copy; <span id="yr"></span> {{footer.copyright}}</div>

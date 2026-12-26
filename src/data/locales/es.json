@@ -321,6 +321,11 @@
       ]
     }
   },
+  "relatedProducts": {
+    "heading": "Pliaj produktoj de la kreinto",
+    "fluxbench": "Iloj por procez-diagramoj laŭ BPMN kaj decid-modeloj laŭ DMN, inkluzive de FlowDelta por flank-al-flanka komparado de versioj.",
+    "cherryquery": "Serĉu en dokumentoj, retpoŝtaĵoj, arkivoj kaj skanitaj dosieroj en Vindozo, sen devi alŝuti viajn dosierojn."
+  },
   "footer": {
     "copyright": "InnerOutliner. Todos los derechos reservados.",
     "linksAriaLabel": "Enlaces del pie de página",

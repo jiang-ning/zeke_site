@@ -321,6 +321,11 @@
       ]
     }
   },
+  "relatedProducts": {
+    "heading": "Meer van de maker",
+    "fluxbench": "Tools voor BPMN-procesdiagrammen en DMN-beslissingsmodellen, waaronder FlowDelta voor het zij-aan-zij vergelijken van versies.",
+    "cherryquery": "Doorzoek documenten, e-mails, archieven en gescande bestanden op Windows, zonder dat je je bestanden hoeft te uploaden."
+  },
   "footer": {
     "copyright": "InnerOutliner. Alle Rechte vorbehalten.",
     "linksAriaLabel": "Fußzeilen-Links",
